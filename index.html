@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katawaz Travel & Tours - Independent travel website redesign concept.">
+  <title>Katawaz Travel & Tours | Explore the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span data-i18n="topMessage">Your journey begins with us.</span>
+    <span>✦ Kabul, Afghanistan</span>
+  </div>
+
+  <header class="header">
+    <a href="#" class="logo">
+      <span class="logo-icon">✈</span>
+      <span>KATAWAZ <small>TRAVEL & TOURS</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <nav id="navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#destinations" data-i18n="navDestinations">Destinations</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="fa">دری</option>
+      <option value="ps">پښتو</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">DISCOVER THE WORLD</span>
+        <h1 data-i18n="heroTitle">Your Journey.<br>Our Passion.</h1>
+        <p data-i18n="heroText">
+          Explore new destinations, discover unforgettable experiences
+          and let us help you plan your next adventure.
+        </p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-primary" data-i18n="exploreBtn">Explore Services →</a>
+          <a href="#contact" class="btn btn-outline" data-i18n="contactBtn">Contact Us</a>
+        </div>
+        <div class="hero-note">
+          <span>✦</span>
+          <span data-i18n="heroNote">Travel planning made simple.</span>
+        </div>
+      </div>
+      <div class="hero-label">
+        <span>✈</span>
+        <div>
+          <strong>KATAWAZ</strong>
+          <small data-i18n="heroLabel">Your travel partner</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info">
+      <div>
+        <span class="info-icon">✈</span>
+        <div><strong data-i18n="info1Title">Flight Tickets</strong>
+          <small data-i18n="info1Text">Travel arrangements</small></div>
+      </div>
+      <div>
+        <span class="info-icon">◎</span>
+        <div><strong data-i18n="info2Title">Visa Services</strong>
+          <small data-i18n="info2Text">Visa assistance</small></div>
+      </div>
+      <div>
+        <span class="info-icon">☾</span>
+        <div><strong data-i18n="info3Title">Umrah Packages</strong>
+          <small data-i18n="info3Text">Religious travel</small></div>
+      </div>
+      <div>
+        <span class="info-icon">🌍</span>
+        <div><strong data-i18n="info4Title">Tour Services</strong>
+          <small data-i18n="info4Text">Explore destinations</small></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1000&q=85" alt="Travel planning">
+        <div class="image-caption">
+          <span>✈</span>
+          <div>
+            <strong data-i18n="aboutBadge">Explore more</strong>
+            <small data-i18n="aboutBadgeText">Make every journey count</small>
+          </div>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="eyebrow" data-i18n="aboutEyebrow">ABOUT OUR AGENCY</span>
+        <h2 data-i18n="aboutTitle">Making Your Travel Dreams Easier</h2>
+        <p data-i18n="aboutText">
+          We aim to make travel planning easier by bringing important
+          travel services together in one place. From flight arrangements
+          to travel assistance, discover services designed around your journey.
+        </p>
+        <ul>
+          <li data-i18n="aboutPoint1">✦ Travel service information</li>
+          <li data-i18n="aboutPoint2">✦ Convenient inquiry options</li>
+          <li data-i18n="aboutPoint3">✦ Helpful travel assistance</li>
+        </ul>
+        <a href="#contact" class="text-link" data-i18n="aboutLink">Get in touch →</a>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="servicesEyebrow">WHAT WE OFFER</span>
+        <h2 data-i18n="servicesTitle">Our Travel Services</h2>
+        <p data-i18n="servicesText">Explore our range of travel-related services.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">✈</div>
+          <h3 data-i18n="service1Title">Flight Ticketing</h3>
+          <p data-i18n="service1Text">Get assistance with flight arrangements and travel inquiries.</p>
+          <a href="#contact" data-i18n="learnMore">Learn more →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">▣</div>
+          <h3 data-i18n="service2Title">Visa Services</h3>
+          <p data-i18n="service2Text">Ask about visa requirements and available assistance.</p>
+          <a href="#contact" data-i18n="learnMore">Learn more →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">☾</div>
+          <h3 data-i18n="service3Title">Umrah Packages</h3>
+          <p data-i18n="service3Text">Explore information about Umrah travel arrangements.</p>
+          <a href="#contact" data-i18n="learnMore">Learn more →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">🌍</div>
+          <h3 data-i18n="service4Title">Tour Services</h3>
+          <p data-i18n="service4Text">Discover destinations and ask about travel planning.</p>
+          <a href="#contact" data-i18n="learnMore">Learn more →</a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">📦</div>
+          <h3 data-i18n="service5Title">Cargo Services</h3>
+          <p data-i18n="service5Text">Ask about cargo and shipment-related services.</p>
+          <a href="#contact" data-i18n="learnMore">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section destinations" id="destinations">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="destEyebrow">GET INSPIRED</span>
+        <h2 data-i18n="destTitle">Explore Popular Destinations</h2>
+        <p data-i18n="destText">A few places to inspire your next journey.</p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=85" alt="Dubai">
+          <div><span data-i18n="destCountry1">United Arab Emirates</span><h3>Dubai</h3></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=85" alt="Istanbul">
+          <div><span data-i18n="destCountry2">Türkiye</span><h3>Istanbul</h3></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=800&q=85" alt="Makkah">
+          <div><span data-i18n="destCountry3">Saudi Arabia</span><h3 data-i18n="destName3">Makkah</h3></div>
+        </article>
+      </div>
+      <p class="demo-note" data-i18n="destNote">Destination examples only. Actual routes and availability must be confirmed with the agency.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-intro">
+        <span class="eyebrow" data-i18n="contactEyebrow">LET'S PLAN YOUR JOURNEY</span>
+        <h2 data-i18n="contactTitle">Where Would You Like To Go?</h2>
+        <p data-i18n="contactText">Send us your travel inquiry and our team can discuss your requirements.</p>
+        <div class="contact-detail">
+          <span>☎</span>
+          <div><small data-i18n="phoneLabel">Phone</small><strong>+93 790 344 696</strong></div>
+        </div>
+        <div class="contact-detail">
+          <span>✉</span>
+          <div><small data-i18n="emailLabel">Email</small><strong>info@katawaztravel.com</strong></div>
+        </div>
+        <div class="contact-detail">
+          <span>⌖</span>
+          <div><small data-i18n="addressLabel">Address</small><strong data-i18n="addressValue">Ansari Square, Kabul, Afghanistan</strong></div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="inquiryForm">
+        <h3 data-i18n="formTitle">Send a Travel Inquiry</h3>
+        <label for="name" data-i18n="nameLabel">Your name</label>
+        <input id="name" name="name" type="text" required placeholder="Your name">
+
+        <label for="email" data-i18n="formEmailLabel">Email address</label>
+        <input id="email" name="email" type="email" required placeholder="Your email">
+
+        <label for="service" data-i18n="formServiceLabel">Service</label>
+        <select id="service" name="service" required>
+          <option value="" data-i18n="selectService">Select a service</option>
+          <option value="Flight Ticketing" data-i18n="formFlight">Flight ticketing</option>
+          <option value="Visa Services" data-i18n="formVisa">Visa services</option>
+          <option value="Umrah Packages" data-i18n="formUmrah">Umrah packages</option>
+          <option value="Tour Services" data-i18n="formTour">Tour services</option>
+          <option value="Cargo Services" data-i18n="formCargo">Cargo services</option>
+        </select>
+
+        <label for="message" data-i18n="messageLabel">Your message</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Tell us about your travel plans"></textarea>
+
+        <button type="submit" class="btn btn-primary submit-btn" data-i18n="sendBtn">Send Inquiry →</button>
+        <p class="form-notice" id="formNotice" data-i18n="formNotice">Demo form: submission opens an email draft; it does not book travel.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo footer-logo">
+      <span class="logo-icon">✈</span>
+      <span>KATAWAZ <small>TRAVEL & TOURS</small></span>
+    </a>
+    <p data-i18n="footerText">Explore the world with confidence.</p>
+    <div class="footer-bottom">
+      <span>© 2026 Katawaz Travel & Tours</span>
+      <span>Independent redesign concept · Developed by M Khalid Zazai</span>
+    </div>
+    <p class="disclaimer" data-i18n="disclaimer">Unofficial demonstration website. Not operated by or affiliated with Katawaz Travel & Tours.</p>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/93790344696" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">☏</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
